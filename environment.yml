@@ -1,0 +1,21 @@
+# conda env create -f environment.yml
+# conda activate hls-reach
+name: hls-reach
+channels:
+  - conda-forge
+dependencies:
+  - python >=3.12
+  # core
+  - numpy >=2.0
+  - pandas >=2.2
+  - scipy >=1.14
+  # geospatial
+  - geopandas >=1.0
+  - shapely >=2.1
+  - rasterio >=1.4          # windowed COG reads
+  - gdal >=3.9
+  # io
+  - pyarrow >=17            # feather files
+  # plotting (step 05)
+  - matplotlib-base >=3.9
+  - requests >=2.32

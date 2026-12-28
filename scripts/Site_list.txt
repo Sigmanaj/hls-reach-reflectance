@@ -1,0 +1,9 @@
+# One site per line: a USGS gage (USGSNNNNNNNN) or an NHDPlus COMID. Lines starting with # are skipped.
+# Example: seven gages in the Upper Colorado River Basin.
+USGS09185600
+USGS09328920
+USGS09272400
+USGS09261000
+USGS09251000
+USGS09260000
+USGS09260050
